@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2060 715" width="2060" height="715">
+  <g id="logotype" transform="translate(60 60)">
+    <g id="ltr-T" transform="translate(0.0 0)"><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M40.5 82.5 L359.5 82.5"/><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M200.0 82.5 L200.0 554.5"/></g>
+    <g id="ltr-f" transform="translate(410.0 0)"><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M140.0 554.5 L140.0 145.5"/><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M140.0 145.5 A120.0 105.0 0 0 1 260.0 40.5"/><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M45.0 248.5 L245.0 248.5"/></g>
+    <g id="ltr-a" transform="translate(765.0 0)"><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M40.5 401.5 A153.0 153.0 0 1 1 346.5 401.5 A153.0 153.0 0 1 1 40.5 401.5"/><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M346.5 248.5 L346.5 554.5"/></g>
+    <g id="ltr-s" transform="translate(1202.0 0)"><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M265.4 292.7 A118.0 76.5 0 1 0 158.5 401.5 A118.0 76.5 0 1 1 51.6 510.3"/></g>
+    <g id="ltr-h" transform="translate(1569.0 0)"><path fill="none" stroke="#121211" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M40.5 348.5 A145.0 100.0 0 0 1 330.5 348.5 L330.5 554.5"/><path fill="none" stroke="#FF7911" stroke-width="81" stroke-linecap="round" stroke-linejoin="round" d="M40.5 40.5 L40.5 554.5"/></g>
+  </g>
+</svg>
